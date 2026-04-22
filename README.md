@@ -101,6 +101,3 @@ This project demonstrates how Python can be used to extract, analyze, and visual
 
 **Swathi Challakonda**
 Data Science & Analytics Enthusiast
-
-```
-```
